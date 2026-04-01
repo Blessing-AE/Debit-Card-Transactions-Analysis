@@ -38,7 +38,8 @@ o	is_cross_border: 1 signifies it was cross_border and 0 signifies it was domest
 **Summary from debit_cards table**
 -	3276 Active Cards
 -	The Netherlands has the most customers
--	4246 of the cards were delivered to the same country as customers' registered addresses
+-	4246 of the cards were delivered to the same country as customers' registered addresses.
+
 **Summary from transactions table**
 -	Customers pay services more to Chinese based merchants.
 -	Most customers purchase items using the POS - in-store purchase and using contactless payment methods.
@@ -105,6 +106,7 @@ ORDER BY unique_decline_reasons DESC;
 | PAYMENT_METHOD_DAILY_LIMIT_EXCEEDED | 589 | 4.21% |
 | FRAUD_SUSPECTED | 492 | 3.51% |
 | PAYMENT_METHOD_MONTHLY_LIMIT_EXCEEDED | 449 | 3.21% |
+
 *Table showing the different decline reasons and by how much declines in percentages.*
 5. **Domestic VS Cross-border payments**
 Most payments were cross-border and the success rates were consistent amongst both - 71.98% for cross-border payments and 72.26% for domestic (same currency) payments.
@@ -141,6 +143,7 @@ FROM debit_card_transactions_analysis.transaction_details
 GROUP BY merchant_category, amount_paid_currency
 ORDER BY num_trx_per_merchant DESC;
 ```
+
 ## 🔑 Key Takeaways from the Project
 This project was instrumental in refining my SQL skills and abilities in effective database manipulation. I was also able to do some python practice while generating the dataset. 
 The project significantly improved my critical and analytical thinking when working with complex data, and using my fintech knowledge in creating a dataset from scratch.
@@ -154,7 +157,9 @@ To take this project a step further, these are the tasks I have set to do with t
 
 ## 📝 Conclusion
 This analysis provides a comprehensive insight to debit card transaction patterns, customer behaviour and operational metrics. The synthetic dataset simulates real-world transaction patterns, allowing for meaningful business insights. 
+
 🙅‍♀️ This dataset should not be used to make business conclusions about a typical financial institution. It was synthetically generated using my knowledge from fintech and interacting with customers daily at my job. No real customer data was extracted from any financial institution. 
+
 ## 👩‍💻 Analyst
 Blessing Ambang Ekwebe
-[![LinkedIn](https://img.shields.io)](www.linkedin.com/in/blessing-ambang-ekwebe-6995a428b)
+[![LinkedIn](www.linkedin.com/in/blessing-ambang-ekwebe-6995a428b)]
