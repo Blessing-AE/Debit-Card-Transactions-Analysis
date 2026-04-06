@@ -108,6 +108,7 @@ ORDER BY unique_decline_reasons DESC;
 | PAYMENT_METHOD_MONTHLY_LIMIT_EXCEEDED | 449 | 3.21% |
 
 *Table showing the different decline reasons and by how much declines in percentages.*
+
 5. **Domestic VS Cross-border payments**
 Most payments were cross-border and the success rates were consistent amongst both - 71.98% for cross-border payments and 72.26% for domestic (same currency) payments.
 ```sql
