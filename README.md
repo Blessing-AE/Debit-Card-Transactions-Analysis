@@ -151,9 +151,13 @@ The project significantly improved my critical and analytical thinking when work
 
 ## 🔮 Future Enhancements
 To take this project a step further, these are the tasks I have set to do with the dataset and analysis:
+
 •	Build an interactive dashboard using tableau
+
 •	Include time-based analysis (hourly, weekly and monthly)
+
 •	Add customer churn predictions
+
 •	Implement machine learning for fraud detection
 
 ## 📝 Conclusion
